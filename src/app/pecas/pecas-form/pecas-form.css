@@ -1,0 +1,38 @@
+.form-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 20px;
+}
+
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.half-width {
+  flex: 1;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 15px;
+}

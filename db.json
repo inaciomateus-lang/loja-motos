@@ -1,0 +1,32 @@
+{
+  "pecas": [
+    {
+      "id": "2",
+      "nome": "Pneu Traseiro 110/90-17 Super City",
+      "marca": "Pirelli",
+      "categoria": "Pneus",
+      "preco": 329,
+      "quantidadeEstoque": 8,
+      "descricao": "Pneu traseiro sem câmara com alta durabilidade"
+    },
+    {
+      "id": "3",
+      "nome": "Óleo 20W50 Mineral 4T",
+      "marca": "Motul",
+      "categoria": "Lubrificantes",
+      "preco": 38.5,
+      "quantidadeEstoque": 45,
+      "descricao": "Óleo lubrificante para motores 4 tempos de motocicletas"
+    },
+    {
+      "nome": "Bateria 12V de 5 Ah (CCA 50 A)",
+      "marca": "Moura ",
+      "categoria": "Elétrica",
+      "preco": 150,
+      "quantidadeEstoque": 500,
+      "descricao": "hishdbdsdb",
+      "id": "FAYqtujRAmU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "f8557d38-1492-4238-8ee1-8d1ae91aa3b7"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -16,6 +17,8 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
+            "polyfills": [
+            "zone.js"],
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "assets": [
@@ -24,9 +27,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.css"
-            ]
+            "styles": ["src/material-theme.scss", "src/styles.css"]
           },
           "configurations": {
             "production": {
